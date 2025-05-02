@@ -2,10 +2,10 @@
   "name": "validator",
   "module": "index.ts",
   "type": "module",
-   "scripts": {
-    "dev": "bun index.ts",
-    "start": "bun index.ts",
-    "build": "bun build"
+  "scripts": {
+    "dev": "node init && bun index.ts",
+    "start": "node init && bun index.ts",
+    "build": "node init && bun build"
   },
   "devDependencies": {
     "@types/bun": "latest"

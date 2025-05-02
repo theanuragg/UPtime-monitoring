@@ -3,9 +3,9 @@
   "module": "index.ts",
   "type": "module",
   "scripts": {
-    "dev": "bun index.ts",
-    "build": "bun build index.ts --outfile dist/index.js",
-    "start": "node dist/index.js"
+    "dev": "node init && bun index.ts",
+    "build": "node init && bun build index.ts --outfile dist/index.js",
+    "start": "node init && node dist/index.js"
   },
   "devDependencies": {
     "@types/bun": "latest"
